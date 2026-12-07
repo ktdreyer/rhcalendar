@@ -19,7 +19,7 @@ to_date = datetime.date(2028, 1, 1)  # something far away...
 
 days = networkdays(from_date=today, to_date=to_date)
 
-print(f'{to_date} is {days} Red Hat business days from now.')
+print(f"{to_date} is {days} Red Hat business days from now.")
 # prints "2028-01-01 is 258 Red Hat business days from now."
 ```
 
@@ -33,7 +33,7 @@ Quebec, Canada. Contributions welcome for other locales.
 days = workdays(from_date, to_date)
 
 # Or use Quebec, Canada holidays:
-days = workdays(from_date, to_date, locale='qc-CA')
+days = workdays(from_date, to_date, locale="qc-CA")
 ```
 
 # Development

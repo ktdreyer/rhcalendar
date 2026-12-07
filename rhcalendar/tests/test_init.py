@@ -6,10 +6,11 @@ def test_init():
 
 
 def test_version_fallback(monkeypatch):
-    """ When _version.py is missing, __version__ falls back gracefully. """
+    """When _version.py is missing, __version__ falls back gracefully."""
     import importlib
     import sys
     import rhcalendar
+
     with monkeypatch.context() as m:
         m.setitem(sys.modules, "rhcalendar._version", None)
         importlib.reload(rhcalendar)

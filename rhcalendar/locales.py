@@ -2,7 +2,7 @@ import datetime
 
 
 locales: dict[str, list[datetime.date]] = {
-    'en-US': [
+    "en-US": [
         datetime.date(2018, 1, 1),
         datetime.date(2018, 3, 30),
         datetime.date(2018, 5, 28),
@@ -158,7 +158,7 @@ locales: dict[str, list[datetime.date]] = {
         datetime.date(2027, 12, 30),
         datetime.date(2027, 12, 31),
     ],
-    'qc-CA': [
+    "qc-CA": [
         datetime.date(2018, 1, 1),
         datetime.date(2018, 3, 30),
         datetime.date(2018, 4, 2),
